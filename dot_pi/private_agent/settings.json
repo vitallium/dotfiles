@@ -35,7 +35,7 @@
     "-builtin:mcp"
   ],
   "enabledModels": [
-    "openai/gpt-6-astra:low",
+    "openai/gpt-6.3-astra:low",
     "openai/gpt-6.2-sol:medium",
     "openai/gpt-6.1-terra:medium",
     "openai/gpt-6-luna:high",
@@ -91,15 +91,5 @@
         "model": "mistral/mistral-5-flash"
       }
     }
-  },
-  "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-mcp-adapter@7.0.1\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:pi-web-access@0.48.0\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:pi-context-view@0.10.0\",\"scope\":\"user\"}": "0.10.0",
-    "{\"source\":\"npm:pi-subagents@0.90.0\",\"scope\":\"user\"}": "0.90.0",
-    "{\"source\":\"npm:@nicknisi/pi-session-name@0.5.0\",\"scope\":\"user\"}": "0.5.0",
-    "{\"source\":\"npm:@nicknisi/pi-composer@1.0.2\",\"scope\":\"user\"}": "1.0.2",
-    "{\"source\":\"npm:pi-autoresearch@2.4.0\",\"scope\":\"user\"}": "2.4.0",
-    "{\"source\":\"npm:pi-better@0.2.0\",\"scope\":\"user\"}": "0.2.0"
   }
 }
