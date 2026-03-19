@@ -43,7 +43,6 @@ uvx = true
 [tools]
 # Keep Rust on top to satisfy dependencies
 rust = { version = "latest", components = "rust-analyzer,rust-src", mr_boxington = true }
-agy = "latest"
 amp = { version = "latest", bun_args = "--trust" }
 biome = "latest"
 cargo-binstall = "latest"
@@ -62,6 +61,7 @@ just = "latest"
 kubectl = "latest"
 lazygit = "latest"
 opencode = "latest"
+nono = "latest"
 pitchfork = "latest"
 prettier = "latest"
 python = { version = "3.15.2", postinstall = "python -m pip install --upgrade pip==26.2.2" }

@@ -2,28 +2,6 @@
 
 lockfile_version = 5
 
-[[tools.agy]]
-version = "1.5.32"
-backend = "aqua:google-antigravity/antigravity-cli"
-specifiers = ["latest"]
-
-[tools.agy."platforms.linux-arm64"]
-checksum = "sha256:81645d3773b58e47a172b714110cc86ac98ff3533d60bd6169b736234817fa32"
-checksum_source = "mise-versions"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.32/agy_cli_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/889107119"
-
-[tools.agy."platforms.linux-x64"]
-checksum = "sha256:e27ebe5049e0dd31d5d7340ac02375e15cacc892e879050343ad2446ffb35a5b"
-checksum_source = "mise-versions"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.32/agy_cli_linux_x64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/889107120"
-
-[tools.agy."platforms.macos-arm64"]
-checksum = "sha256:635d63a0ef40890a9f5ed2079278925e3de568ae543e777309ead23b33699c82"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.32/agy_cli_mac_arm64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/889107558"
-
 [[tools.amp]]
 version = "0.0.1797669077-g4c303e"
 backend = "npm:@ampcode/cli"
@@ -737,6 +715,29 @@ url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz"
 checksum = "sha256:6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406"
 url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
 
+[[tools.nono]]
+version = "0.83.0"
+backend = "github:nolabs-ai/nono"
+specifiers = ["latest"]
+
+[tools.nono."platforms.linux-arm64"]
+checksum = "sha256:32916356a4c3a4d73a0ebe49586fddab0e8bd9d09652add359785ea02da5bed2"
+url = "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/nolabs-ai/nono/releases/assets/827215111"
+provenance = "github-attestations"
+
+[tools.nono."platforms.linux-x64"]
+checksum = "sha256:e3e659589a8cfc7676d228c7e0657288f86c8cee83dce3947c7debeccce45aab"
+url = "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/nolabs-ai/nono/releases/assets/827215128"
+provenance = "github-attestations"
+
+[tools.nono."platforms.macos-arm64"]
+checksum = "sha256:7a9f09e9384fa8cbb3cf557d3d085791f97e6e83271fc71f92361b16bf50075a"
+url = "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/nolabs-ai/nono/releases/assets/827215110"
+provenance = "github-attestations"
+
 [[tools."npm:@bitbonsai/mcpvault"]]
 version = "0.19.1"
 backend = "npm:@bitbonsai/mcpvault"
@@ -768,7 +769,7 @@ backend = "npm:@playwright/mcp"
 specifiers = ["latest"]
 
 [[tools."npm:@upstash/context7-mcp"]]
-version = "4.9.11"
+version = "4.9.12"
 backend = "npm:@upstash/context7-mcp"
 specifiers = ["latest"]
 
