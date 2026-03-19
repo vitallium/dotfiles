@@ -27,8 +27,7 @@
     "npm:@nicknisi/pi-composer@1.0.3",
     "npm:pi-autoresearch@2.4.0",
     "npm:pi-better@0.2.0",
-    "git:github.com/johnlindquist/pi-emphasis@f884b736c489944ee778ab951c7f78580f137b02",
-    "git:github.com/obra/superpowers#522986dabe61efd8bee711a6ffe30df679cf6195"
+    "git:github.com/johnlindquist/pi-emphasis@f884b736c489944ee778ab951c7f78580f137b02"
   ],
   "deviceId": "a856887f-a875-4738-acd5-cfc16ec9e0ac",
   "extensions": [
