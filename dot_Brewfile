@@ -60,12 +60,12 @@ cask '1password'
 cask '1password-cli'
 cask 'acorn'
 cask 'appcleaner'
-cask 'balenaetcher'
 cask 'cap'
 cask 'cleanshot'
 cask 'daisydisk'
 cask 'discord'
 cask 'elgato-control-center'
+cask 'etcher'
 cask 'firefox'
 cask 'firefox@developer-edition'
 cask 'font-inter'
@@ -101,6 +101,7 @@ cask 'slack'
 cask 'sublime-merge'
 cask 'tailscale-app'
 cask 'telegram'
+cask 'tinycast'
 cask 'todoist-app'
 cask 'visual-studio-code'
 cask 'zed@preview'
@@ -133,9 +134,6 @@ mas 'Xcode', id: 497799835
 
 tap 'nikgrbn/tap', 'https://github.com/nikgrbn/homebrew-tap', trusted: true
 brew 'finder-menu', postinstall: 'finder-menu enable'
-
-tap 'abue-ammar/tinycast', 'https://github.com/abue-ammar/homebrew-tinycast', trusted: true
-cask 'tinycast'
 
 tap 'tw93/tap', 'https://github.com/tw93/homebrew-tap', trusted: true
 brew 'mole'
