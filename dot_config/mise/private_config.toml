@@ -48,7 +48,6 @@ amp = { version = "latest", bun_args = "--trust" }
 biome = "latest"
 cargo-binstall = "latest"
 cosign = "3"
-codex = "latest"
 difftastic = "latest"
 chezmoi = "2"
 fnox = "1.50.0"
