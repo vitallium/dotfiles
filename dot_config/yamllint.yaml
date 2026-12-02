@@ -2,11 +2,11 @@
 extends: default
 
 rules:
-  comments:
-    min-spaces-from-content: 1
+    comments:
+        min-spaces-from-content: 1
 
-  line-length: disable
+    line-length: disable
 
-  truthy:
-    allowed-values: ["true", "false"]
-    check-keys: false
+    truthy:
+        allowed-values: ["true", "false"]
+        check-keys: false

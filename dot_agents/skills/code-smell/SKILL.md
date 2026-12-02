@@ -6,6 +6,7 @@ description: Use when asked to review a codebase for concrete code smells, archi
 You are auditing the codebase in the current working directory for code smells and architectural problems. The goal is an audit the maintainers can act on. Every finding should be real, verified against the current code, and not already tracked.
 
 Inputs. Use these defaults unless the user overrides them:
+
 - Tracker file: `AUDIT.md` at the repo root. Create it if it's missing; add to new file if it exists.
 - Scope: all first-party source. Exclude vendored, generated and build output (`vendor/`, `node_modules/`, `dist/`, `build/`, lockfiles, migrations' generated SQL, compiled assets).
 - Changes allowed: the tracker file only. Don't edit source or tests, and don't commit.
@@ -27,6 +28,7 @@ Then map the structure: top-level modules or packages, entry points (HTTP routes
 ## What to look for
 
 **Smells.** Check the code against the refactoring.guru catalog. Translate each smell to the paradigm in use: in functional or module-based code, "class" means module or closure, "inheritance" includes composition hierarchies, and "switch statements" includes any branching on a type tag or discriminant.
+
 - **Bloaters:** Long Method, Large Class, Primitive Obsession, Long Parameter List, Data Clumps.
 - **Object-orientation abusers:** Switch Statements, Temporary Field, Refused Bequest, Alternative Classes with Different Interfaces.
 - **Change preventers:** Divergent Change, Shotgun Surgery, Parallel Inheritance Hierarchies.
@@ -34,6 +36,7 @@ Then map the structure: top-level modules or packages, entry points (HTTP routes
 - **Couplers:** Feature Envy, Inappropriate Intimacy, Message Chains, Middle Man, Incomplete Library Class.
 
 **Architecture.**
+
 - **SOLID.** Units with more than one reason to change. Adding a variant (a new provider, format, handler or plugin) that requires editing core code (open/closed). Implementations that can't honour their contract. Interfaces that force members on implementers that don't need them. Core code that depends on concrete implementations or test doubles.
 - **Boundaries and layering.** Whether dependencies point the right way. Transport, framework or vendor details leaking into domain logic. Global state and service locators used where injection is available. Circular imports.
 - **Extension points.** If the project exposes plugins, drivers, hooks or a public API, check whether a third-party extension gets correct behaviour from the defaults, or silent no-ops and hard-coded lists of the built-in variants.
@@ -43,6 +46,7 @@ Then map the structure: top-level modules or packages, entry points (HTTP routes
 ## How to work
 
 Split the in-scope source into slices along module boundaries, sized so each is readable in full. Use about 3 slices for roughly 15k lines and add one per further 5–10k lines, up to 6. Give each slice to a read-only subagent, running in parallel. Give each subagent:
+
 - the conventions you wrote down;
 - what the tracker already covers;
 - this checklist and the evidence standard below;
@@ -51,6 +55,7 @@ Split the in-scope source into slices along module boundaries, sized so each is 
 Tell each one to read every file in its slice in full, and to read outside it only for cross-file context. A slice's findings should be rooted in that slice.
 
 While they run, don't repeat their work. When they report back, you do the verification yourself:
+
 - Open the cited lines for every P0 and P1 finding, and for any claim of dead code or a runtime bug.
 - Check runtime claims with a one-liner in the project's language (`php -r`, `node -e`, `python -c`) or by reading the test that covers the path.
 - Drop findings that don't hold up. Merge ones that several slices found separately, especially change preventers that span slices.
@@ -58,6 +63,7 @@ While they run, don't repeat their work. When they report back, you do the verif
 ## Evidence standard
 
 A finding is included only if all of these hold:
+
 - It cites `path:line` from the current tree and quotes or names the code involved.
 - It states a concrete consequence: a wrong result, a change that has to touch several named places, an API that callers will misuse, or code that can be deleted.
 - Dead code has grep proof across source, tests, examples and docs. Allow for dynamic dispatch, reflection, framework conventions (magic methods, route or DI auto-wiring, exported public API) and string-based lookups before calling something unused.
@@ -87,6 +93,7 @@ Tick an item when it lands, and note the commit next to it.
 Number items in one sequence across all sections, continuing from the highest existing number. Add `Needs a decision.` where a maintainer has to choose. Group P3 items under short subheadings (Duplicates to remove, Dead code, Primitive values, Splits).
 
 Then reply in chat with:
+
 - how many findings were added at each priority;
 - the P0 items in one line each;
 - the three changes that would delete the most code, with rough line counts;

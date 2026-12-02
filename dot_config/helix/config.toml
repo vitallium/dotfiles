@@ -29,14 +29,7 @@ cursor-line = "warning"
 other-lines = "hint"
 
 [keys.normal]
-C-g = [
-    ":write-all",
-    ":new",
-    ":insert-output lazygit",
-    ":buffer-close!",
-    ":redraw",
-    ":reload-all"
-]
+C-g = [":write-all", ":new", ":insert-output lazygit", ":buffer-close!", ":redraw", ":reload-all"]
 D = "extend_to_line_end"
 
 [keys.normal."C-t"]

@@ -100,9 +100,10 @@ Not every comment requires a code change. Questions, acknowledgements, and alrea
    - Only mention a commit SHA if a real pushed commit exists
 
 10. Resolve conversations only when appropriate.
-   - Resolve a review thread only if the concern has actually been addressed and the team workflow allows authors to resolve threads
-   - Do not auto-resolve rejected, ambiguous, or stale threads unless the user explicitly wants that
-   - If team norms suggest reviewers should verify the fix first, leave the thread unresolved and state that in the reply
+
+- Resolve a review thread only if the concern has actually been addressed and the team workflow allows authors to resolve threads
+- Do not auto-resolve rejected, ambiguous, or stale threads unless the user explicitly wants that
+- If team norms suggest reviewers should verify the fix first, leave the thread unresolved and state that in the reply
 
 ## How to reply to PR review comments
 
