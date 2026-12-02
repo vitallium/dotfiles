@@ -51,10 +51,12 @@ uvx = true
 [tools]
 # Keep Rust on top to satisfy dependencies
 rust = { version = "latest", components = "rust-analyzer,rust-src", mr_boxington = true }
+agy = "latest"
 amp = { version = "latest", allow_builds = ["@ampcode/cli"] }
 biome = "latest"
 cargo-binstall = "latest"
 cosign = "3"
+codex = "latest"
 difftastic = "latest"
 chezmoi = "2"
 fnox = "1.50.0"
