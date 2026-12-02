@@ -15,15 +15,15 @@ data:
     vault_path: {{ .chezmoi.homeDir }}/Documents/Obsidian/Personal
   ghostty:
     font:
-      name: PragmataPro Mono Liga
+      name: Berkeley Mono Variable
 {{- if (eq .chezmoi.os "darwin") }}
-      size: 16.0
+      size: 15.0
 {{- else }}
-      size: 12.0
+      size: 11.0
 {{- end }}
   zed:
     terminal_font:
-      name: PragmataPro Mono Liga
+      name: Berkeley Mono Variable
     buffer_font:
-      name: PragmataPro Mono Liga
-      size: 16
+      name: Berkeley Mono Variable
+      size: 15
