@@ -15,15 +15,18 @@ data:
     vault_path: {{ .chezmoi.homeDir }}/Documents/Obsidian/Personal
   ghostty:
     font:
-      name: Berkeley Mono Variable
+      name: MonoLisaCode
 {{- if (eq .chezmoi.os "darwin") }}
-      size: 15.0
+      size: 14.0
 {{- else }}
       size: 11.0
 {{- end }}
   zed:
     terminal_font:
-      name: Berkeley Mono Variable
+      name: MonoLisaCode
     buffer_font:
-      name: Berkeley Mono Variable
-      size: 15
+      name: MonoLisaCode
+      size: 14
+    markdown_font:
+      name: MonoLisaText
+      size: 14
