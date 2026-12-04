@@ -1,8 +1,8 @@
 [
-	{
-		"context": "Workspace",
-		"bindings": {
-			"ctrl-\\": "terminal_panel::ToggleFocus"
-		}
-	}
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-\\": "terminal_panel::ToggleFocus"
+    }
+  }
 ]

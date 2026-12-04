@@ -12,13 +12,13 @@ idiomatic_version_file_enable_tools = ["go", "node", "python", "rust", "terrafor
 
 minimum_release_age = "3d"
 minimum_release_age_excludes = [
-	"amp",
-	"mr-boxington",
-	"npm:@earendil-works/pi-coding-agent",
-	"npm:@getpaseo/cli",
-	"pitchfork",
-	"pipx:mistral-vibe",
-	"usage",
+  "amp",
+  "mr-boxington",
+  "npm:@earendil-works/pi-coding-agent",
+  "npm:@getpaseo/cli",
+  "pitchfork",
+  "pipx:mistral-vibe",
+  "usage",
 ]
 
 trusted_config_paths = ["~/Development"]
