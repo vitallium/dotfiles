@@ -1,9 +1,9 @@
 {
-	"items": {
-		"statuses": {
-			"hide": [
-				"mcp"
-			]
-		}
-	}
+  "items": {
+    "statuses": {
+      "hide": [
+        "mcp"
+      ]
+    }
+  }
 }
