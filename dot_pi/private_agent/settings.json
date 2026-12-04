@@ -20,6 +20,7 @@
 		"npm:@nicknisi/pi-session-name@0.4.2",
 		"npm:@nicknisi/pi-composer@1.0.1",
 		"npm:pi-autoresearch@2.2.0",
+		"npm:pi-better@0.2.0",
 		"git:github.com/johnlindquist/pi-emphasis@f884b736c489944ee778ab951c7f78580f137b02",
 		"git:github.com/obra/superpowers#22f0b463e7a5e579904dd6211a520321035526f7"
 	],
@@ -50,6 +51,7 @@
 		"reserveTokens": 64000,
 		"keepRecentTokens": 40000
 	},
+	"better": { "model": "mistral/deepseek-v4-1-flash-1017", "thinking": "high" },
 	"subagents": {
 		"defaultModel": "openai/gpt-6-luna",
 		"agentOverrides": {
