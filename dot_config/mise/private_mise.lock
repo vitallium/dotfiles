@@ -30,7 +30,7 @@ backend = "npm:@ampcode/cli"
 specifiers = ["latest"]
 
 [tools.amp.options]
-allow_builds = '["@ampcode/cli"]'
+bun_args = "--trust"
 
 [[tools.biome]]
 version = "2.6.10"
@@ -776,9 +776,6 @@ specifiers = ["latest"]
 version = "0.20.3"
 backend = "npm:@getpaseo/cli"
 specifiers = ["latest"]
-
-[tools."npm:@getpaseo/cli".options]
-allow_builds = '["@getpaseo/cli"]'
 
 [[tools."npm:@playwright/mcp"]]
 version = "0.0.86"
