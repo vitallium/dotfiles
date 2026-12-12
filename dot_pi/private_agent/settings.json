@@ -2,8 +2,8 @@
   "$schema": "https://pi.dev/schemas/settings.schema.json",
   "lastChangelogVersion": "1.10.0",
   "theme": "light/dark",
-  "defaultProvider": "openai",
-  "defaultModel": "gpt-6.2-sol",
+  "defaultProvider": "mistral",
+  "defaultModel": "mistral-large-latest",
   "defaultThinkingLevel": "medium",
   "defaultTools": [
     "+codemode",
@@ -42,8 +42,9 @@
     "mistral/mistral-medium-latest",
     "mistral/mistral-large-latest",
     "mistral/zai-glm-5-3",
-    "mistral/deepseek-v4-1-flash-1017",
-    "xai/grok-4.7"
+    "mistral/zai-glm-5-3-flash",
+    "mistral/zai-glm-5-4",
+    "mistral/deepseek-v4-1-flash-1017"
   ],
   "retry": {
     "enabled": true,
@@ -64,31 +65,40 @@
     "thinking": "high"
   },
   "subagents": {
-    "defaultModel": "openai/gpt-6-luna",
+    "defaultModel": "mistral/mistral-large-latest",
     "agentOverrides": {
       "delegate": {
-        "model": "openai/gpt-6.1-terra",
+        "model": "mistral/deepseek-v4-1-flash-1017",
         "thinking": "medium"
       },
       "reviewer": {
-        "model": "openai/gpt-6-astra"
+        "model": "mistral/mistral-large-latest"
       },
       "oracle": {
-        "model": "openai/gpt-6-astra",
+        "model": "mistral/mistral-large-latest",
         "thinking": "high"
       },
       "scout": {
-        "model": "openai/gpt-6-luna",
+        "model": "mistral/zai-glm-5-3-flash",
         "thinking": "low"
       },
       "worker": {
-        "model": "openai/gpt-6.1-terra",
+        "model": "mistral/deepseek-v4-1-flash-1017",
         "thinking": "medium"
       },
       "researcher": {
-        "model": "openai/gpt-6-luna",
-        "thinking": "low"
+        "model": "mistral/zai-glm-5-4"
       }
     }
+  },
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-mcp-adapter@7.0.1\",\"scope\":\"user\"}": "7.0.1",
+    "{\"source\":\"npm:pi-web-access@0.48.0\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-context-view@0.10.0\",\"scope\":\"user\"}": "0.10.0",
+    "{\"source\":\"npm:pi-subagents@0.90.0\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:@nicknisi/pi-session-name@0.5.0\",\"scope\":\"user\"}": "0.5.0",
+    "{\"source\":\"npm:@nicknisi/pi-composer@1.0.2\",\"scope\":\"user\"}": "1.0.2",
+    "{\"source\":\"npm:pi-autoresearch@2.4.0\",\"scope\":\"user\"}": "2.4.0",
+    "{\"source\":\"npm:pi-better@0.2.0\",\"scope\":\"user\"}": "0.2.0"
   }
 }
