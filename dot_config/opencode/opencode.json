@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "mistral/mistral-large-latest",
+  "instructions": ["~/.agents/SYSTEM.md"],
+  "compaction": {
+    "auto": true,
+    "buffer": 64000,
+    "keep": { "tokens": 40000 }
+  },
+  "plugins": [
+    "@plannotator/opencode@latest",
+    "@dietrichgebert/ponytail"
+  ]
+}
