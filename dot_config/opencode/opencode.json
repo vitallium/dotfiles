@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "mistral/mistral-large-latest",
+  "model": "mistral/mistral-5-flash",
   "instructions": ["~/.agents/SYSTEM.md"],
   "compaction": {
     "auto": true,
