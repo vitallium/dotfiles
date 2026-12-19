@@ -35,10 +35,6 @@
     "-builtin:mcp"
   ],
   "enabledModels": [
-    "openai/gpt-6.3-astra:low",
-    "openai/gpt-6.2-sol:medium",
-    "openai/gpt-6.1-terra:medium",
-    "openai/gpt-6-luna:high",
     "mistral/mistral-large-latest",
     "mistral/mistral-5-flash",
     "mistral/mistral-5-nano",
