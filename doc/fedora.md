@@ -376,13 +376,10 @@ brightness preferences and works with the Framework Laptop's ambient light senso
 Download `Install-Lux-Capacitor.run` from the
 [latest release](https://github.com/EricGetsIT/lux-capacitor/releases/latest).
 
-Deactivate `mise` first so its shims don't interfere with the installer, then
-run it:
+Deactivate `mise` so its shims don't interfere with the installer, then run it:
 
 ```fish
-command mise deactivate | source
-bash Install-Lux-Capacitor.run --check
-bash Install-Lux-Capacitor.run
+command mise deactivate | source; bash Install-Lux-Capacitor.run
 ```
 
 Log out and back in afterward. Both screen and keyboard Auto start enabled on a
