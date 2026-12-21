@@ -373,13 +373,12 @@ fprintd-enroll
 Automatic screen and keyboard brightness based on ambient light. Learns your
 brightness preferences and works with the Framework Laptop's ambient light sensor.
 
-Download `Install-Lux-Capacitor.run` from the
-[latest release](https://github.com/EricGetsIT/lux-capacitor/releases/latest).
-
-Deactivate `mise` so its shims don't interfere with the installer, then run it:
+Download and run the installer from the
+[latest release](https://github.com/EricGetsIT/lux-capacitor/releases/latest),
+deactivating `mise` so its shims don't interfere:
 
 ```fish
-command mise deactivate | source; bash Install-Lux-Capacitor.run
+curl -fsSL https://github.com/EricGetsIT/lux-capacitor/releases/latest/download/Install-Lux-Capacitor.run -o Install-Lux-Capacitor.run; command mise deactivate | source; bash Install-Lux-Capacitor.run
 ```
 
 Log out and back in afterward. Both screen and keyboard Auto start enabled on a
