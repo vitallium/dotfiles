@@ -8,7 +8,6 @@
     "keep": { "tokens": 40000 }
   },
   "plugins": [
-    "@plannotator/opencode@latest",
-    "@dietrichgebert/ponytail"
+    "@plannotator/opencode@latest"
   ]
 }
