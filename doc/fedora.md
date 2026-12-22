@@ -268,10 +268,10 @@ sudo dnf install -y 1password 1password-cli
 
 ### Install [Darkline](https://anoma.ly/darkline/)
 
-PDF viewer and editor. Installs the app and the `darkline` CLI.
+PDF viewer and editor (x86_64).
 
 ```bash
-curl -fsSL https://anoma.ly/release/darkline/cli/stable/install-sh | sh
+sudo dnf install -y https://anoma.ly/release/darkline/desktop/stable/linux-x64-rpm
 ```
 
 ## Configure Gnome
