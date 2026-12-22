@@ -2,15 +2,6 @@
 
 lockfile_version = 5
 
-[[tools.amp]]
-version = "0.0.1797955246-g1cf822"
-backend = "npm:@ampcode/cli"
-specifiers = ["latest"]
-
-[tools.amp.options]
-allow_builds = '["@ampcode/cli"]'
-bun_args = "--trust"
-
 [[tools.biome]]
 version = "2.6.11"
 backend = "aqua:biomejs/biome"
