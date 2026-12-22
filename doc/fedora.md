@@ -366,7 +366,7 @@ gsettings set org.gnome.desktop.input-sources xkb-options "['caps:ctrl_modifier'
 Framework laptops deliver firmware updates (BIOS, retimer, and component controllers) via LVFS:
 
 ```bash
-fwupdmgr refresh && fwupdmgr update
+fwupdmgr refresh && fwupdmgr update -y
 ```
 
 ### Configure fingerprint reader
