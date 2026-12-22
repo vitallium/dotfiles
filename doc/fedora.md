@@ -98,7 +98,7 @@ sudo dnf upgrade -y --refresh
 sudo dnf group upgrade -y core
 sudo dnf install -y rpmfusion-free-release-tainted rpmfusion-nonfree-release-tainted dnf-plugins-core
 sudo dnf copr enable -y dusansimic/themes
-sudo dnf swap ffmpeg-free ffmpeg --allowerasing
+sudo dnf swap -y ffmpeg-free ffmpeg --allowerasing
 ```
 
 ### Enable Terra repository
