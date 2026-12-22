@@ -94,7 +94,7 @@ sudo dnf install -y gnome-tweaks
 ```bash
 sudo dnf install -y https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm
 sudo dnf install -y https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
-sudo dnf upgrade --refresh
+sudo dnf upgrade -y --refresh
 sudo dnf group upgrade -y core
 sudo dnf install -y rpmfusion-free-release-tainted rpmfusion-nonfree-release-tainted dnf-plugins-core
 sudo dnf copr enable dusansimic/themes
