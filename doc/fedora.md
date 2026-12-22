@@ -232,7 +232,7 @@ flatpak install -y flathub com.discordapp.Discord \
                            io.github.realmazharhussain.GdmSettings \
                            org.signal.Signal \
                            com.gitbutler.gitbutler
-flatpak update
+flatpak update -y
 ```
 
 ### Install podman
