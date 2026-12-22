@@ -1,12 +1,14 @@
-{{- if (eq .chezmoi.os "darwin") -}}
+{{- if or (eq .chezmoi.os "darwin") (eq .chezmoi.os "linux") -}}
 #!/usr/bin/env bash
 
 echo "Install/upgrade mise"
 
 if [[ ! $(command -v mise) ]]; then
   curl https://mise.run | sh
+{{- if (eq .chezmoi.os "darwin") }}
 elif brew list --formula | grep -q '^mise$'; then
   brew upgrade mise
+{{- end }}
 else
   mise self-update -y
 fi
