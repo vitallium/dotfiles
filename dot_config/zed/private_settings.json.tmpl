@@ -156,7 +156,7 @@
     },
     "obsidian": {
       "command": "mcpvault",
-      "args": ["/Users/vslobodin/Documents/Obsidian/Personal"]
+      "args": [{{ .obsidian.vault_path | toJson }}]
     },
     "excalidraw": {
       "url": "https://mcp.excalidraw.com"
