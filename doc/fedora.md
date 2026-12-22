@@ -25,6 +25,7 @@
   - [Install flatpaks](#install-flatpaks)
   - [Install podman](#install-podman)
   - [Install 1password CLI](#install-1password-cli)
+  - [Install Darkline](#install-darkline)
 - [Configure Gnome](#configure-gnome)
   - [Install packages](#install-packages)
   - [User interface](#user-interface)
@@ -263,6 +264,14 @@ repo_gpgcheck=1
 gpgkey=https://downloads.1password.com/linux/keys/1password.asc
 EOF
 sudo dnf install -y 1password 1password-cli
+```
+
+### Install [Darkline](https://anoma.ly/darkline/)
+
+PDF viewer and editor (x86_64).
+
+```bash
+sudo dnf install -y https://anoma.ly/release/darkline/desktop/stable/linux-x64-rpm
 ```
 
 ## Configure Gnome
