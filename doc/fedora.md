@@ -117,7 +117,7 @@ sudo dnf install -y ghostty
 
 ```bash
 sudo dnf config-manager setopt fedora-cisco-openh264.enabled=1
-sudo dnf group upgrade multimedia --allowerasing --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin
+sudo dnf group upgrade -y multimedia --allowerasing --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin
 sudo dnf install -y intel-media-driver libva \
                libva-utils gstreamer1-vaapi \
                intel-gpu-tools mesa-dri-drivers
