@@ -43,7 +43,7 @@
 ### Install updates
 
 ```bash
-sudo dnf upgrade --refresh
+sudo dnf upgrade -y --refresh
 ```
 
 ### Change the hostname to `serenity`
