@@ -97,7 +97,7 @@ sudo dnf install -y https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfr
 sudo dnf upgrade -y --refresh
 sudo dnf group upgrade -y core
 sudo dnf install -y rpmfusion-free-release-tainted rpmfusion-nonfree-release-tainted dnf-plugins-core
-sudo dnf copr enable dusansimic/themes
+sudo dnf copr enable -y dusansimic/themes
 sudo dnf swap ffmpeg-free ffmpeg --allowerasing
 ```
 
