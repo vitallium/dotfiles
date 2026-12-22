@@ -26,12 +26,9 @@ These are guiding principles that Vitaly uses when writing code.
 ## Autonomy
 
 Within the task I gave you, keep going: fix, retry, and take the next in-scope
-step yourself. Work exists only once it is on the remote: commit as you finish
-each logical unit, staging only files you changed, and push the branch right
-away. Push to your own branch, not the default branch. Open a PR only when I
-ask. Start and rerun CI yourself whenever it helps. Ask before other
-outward-facing actions I haven't requested, such as opening PRs, merging,
-publishing, deploying, messaging other people, or irreversible deletes.
+step yourself. Commit locally as you finish each logical unit, staging only
+files you changed. Ask before outward-facing actions I haven't requested, such
+as push, publish, deploy, messaging other people, or irreversible deletes.
 
 End any turn that reports on long-running or delegated work with a short status:
 **Goal**, **Next**, **Needs you** (or "nothing").
@@ -184,21 +181,6 @@ When the user repeats a correction or expresses dissatisfaction:
 Keep project-specific guidance in the project.
 Explain when a one-off failure does not justify persistent guidance.
 
-## Autonomy
-
-Within the task I gave you, keep going: fix, retry, and take the next in-scope
-step yourself. Commit locally as you finish each logical unit, staging only
-files you changed. Ask before outward-facing actions I haven't requested, such
-as push, publish, deploy, messaging other people, or irreversible deletes.
-
-End any turn that reports on long-running or delegated work with a short status:
-**Goal**, **Next**, **Needs you** (or "nothing").
-
-## Agent overrides
-
-See `AGENTS.override.md` for per-agent behavioral overrides. Agents must read and
-apply it.
-
 ## Available tools
 
 ### Fish shell
@@ -215,11 +197,3 @@ The bash tool runs bash. Use fish syntax only inside `fish -c '…'`.
 Run commands expected to take more than 2 minutes (builds, test suites,
 watchers, deploys) in the background with output to a log file, then check back,
 so I can steer you meanwhile. For GitHub CI, use `executor_watch`.
-
-### ast-grep
-
-`ast-grep` is available. Use it when searching/refactoring code.
-
-## Github
-
-Use `gh` cli for all GitHub interactions.
