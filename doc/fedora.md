@@ -130,7 +130,7 @@ suboptimal performance on newer Intel laptops (Panther Lake / Core Ultra series)
 better performance on frameworks like the Framework Laptop 13 Pro:
 
 ```bash
-sudo dnf swap tuned-ppd power-profiles-daemon
+sudo dnf swap -y tuned-ppd power-profiles-daemon
 sudo systemctl enable --now power-profiles-daemon
 ```
 
