@@ -2,11 +2,14 @@ font-family = "{{ .ghostty.font.name }}"
 font-size = {{ .ghostty.font.size }}
 theme = light:modus_operandi,dark:tokyonight
 mouse-hide-while-typing = true
-shell-integration-features = ssh-env,ssh-terminfo
+shell-integration-features = cursor,no-sudo,title,ssh-env,ssh-terminfo,path
 bell-features = border
 
 ## macOS
 quit-after-last-window-closed = true
+notify-on-command-finish = unfocused
+notify-on-command-finish-action = no-bell,notify
+notify-on-command-finish-after = 10s
 
 # Quick Terminal (macOS)
 keybind = global:option+grave_accent=toggle_quick_terminal
