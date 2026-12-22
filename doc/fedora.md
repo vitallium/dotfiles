@@ -104,7 +104,7 @@ sudo dnf swap -y ffmpeg-free ffmpeg --allowerasing
 ### Enable Terra repository
 
 ```bash
-sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
+sudo dnf install -y --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
 ```
 
 ### Install Ghostty terminal emulator
