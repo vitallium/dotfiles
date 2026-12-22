@@ -36,6 +36,7 @@
 - [Framework Laptop specific configuration](#framework-laptop-specific-configuration)
   - [Update firmware](#update-firmware)
   - [Configure fingerprint reader](#configure-fingerprint-reader)
+  - [Install Lux Capacitor](#install-lux-capacitor)
 
 ## Post installation steps
 
@@ -375,3 +376,19 @@ The Goodix fingerprint sensor on the power button works natively:
 ```bash
 fprintd-enroll
 ```
+
+### Install [Lux Capacitor](https://github.com/EricGetsIT/lux-capacitor)
+
+Automatic screen and keyboard brightness based on ambient light. Learns your
+brightness preferences and works with the Framework Laptop's ambient light sensor.
+
+Download and run the installer from the
+[latest release](https://github.com/EricGetsIT/lux-capacitor/releases/latest),
+deactivating `mise` so its shims don't interfere:
+
+```fish
+curl -fsSL https://github.com/EricGetsIT/lux-capacitor/releases/latest/download/Install-Lux-Capacitor.run -o Install-Lux-Capacitor.run; command mise deactivate | source; bash Install-Lux-Capacitor.run
+```
+
+Log out and back in afterward. Both screen and keyboard Auto start enabled on a
+fresh install. `mise` will reactivate automatically in new shells.
