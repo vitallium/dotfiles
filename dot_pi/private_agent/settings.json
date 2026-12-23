@@ -26,6 +26,7 @@
     "npm:@nicknisi/pi-composer@1.0.3",
     "npm:pi-autoresearch@2.4.0",
     "npm:pi-better@0.2.0",
+    "npm:@juanbenjumea/pi-vibe-acp@0.9.5",
     "git:github.com/johnlindquist/pi-emphasis@f884b736c489944ee778ab951c7f78580f137b02"
   ],
   "deviceId": "a856887f-a875-4738-acd5-cfc16ec9e0ac",
@@ -36,10 +37,14 @@
     "mistral/mistral-large-latest",
     "mistral/mistral-5-flash",
     "mistral/mistral-5-nano",
-    "mistral/zai-glm-5-3",
     "mistral/zai-glm-5-3-flash",
-    "mistral/zai-glm-5-4",
-    "mistral/deepseek-v4-1-flash-1017"
+    "mistral/deepseek-v4-1-flash-1017",
+    "vibe/mistral-5-flash",
+    "vibe/mistral-5-nano",
+    "vibe/zai-glm-5-3",
+    "vibe/mistral-large-4-0",
+    "vibe/zai-glm-5-3-flash",
+    "vibe/deepseek-v4-1-flash-1017"
   ],
   "retry": {
     "enabled": true,
