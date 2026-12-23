@@ -3,6 +3,8 @@ CLAUDE.md
 AGENTS.md
 install.sh
 doc/
+mise.toml
+mise.lock
 
 .config/fish/fish_history
 .config/fish/fish_variables
