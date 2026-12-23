@@ -62,7 +62,7 @@ opencode = "latest"
 nono = "latest"
 pitchfork = "latest"
 prettier = "latest"
-python = { version = "3.15.2", postinstall = "python -m pip install --upgrade pip==26.2.2" }
+python = { version = "3.15.3", postinstall = "python -m pip install --upgrade pip==26.2.2" }
 ruby = { version = "latest", depends = ["rust"] }
 shellcheck = "latest"
 shfmt = "latest"
