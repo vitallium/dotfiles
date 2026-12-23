@@ -830,7 +830,7 @@ url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/92087
 provenance = "github-attestations"
 
 [[tools."pipx:mistral-vibe"]]
-version = "3.2.8"
+version = "3.2.9"
 backend = "pipx:mistral-vibe"
 specifiers = ["latest"]
 
