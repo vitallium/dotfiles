@@ -43,7 +43,7 @@
 ### Install updates
 
 ```bash
-sudo dnf upgrade --refresh
+sudo dnf upgrade -y --refresh
 ```
 
 ### Change the hostname to `serenity`
@@ -94,17 +94,17 @@ sudo dnf install -y gnome-tweaks
 ```bash
 sudo dnf install -y https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm
 sudo dnf install -y https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
-sudo dnf upgrade --refresh
+sudo dnf upgrade -y --refresh
 sudo dnf group upgrade -y core
 sudo dnf install -y rpmfusion-free-release-tainted rpmfusion-nonfree-release-tainted dnf-plugins-core
-sudo dnf copr enable dusansimic/themes
-sudo dnf swap ffmpeg-free ffmpeg --allowerasing
+sudo dnf copr enable -y dusansimic/themes
+sudo dnf swap -y ffmpeg-free ffmpeg --allowerasing
 ```
 
 ### Enable Terra repository
 
 ```bash
-sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
+sudo dnf install -y --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
 ```
 
 ### Install Ghostty terminal emulator
@@ -117,7 +117,7 @@ sudo dnf install -y ghostty
 
 ```bash
 sudo dnf config-manager setopt fedora-cisco-openh264.enabled=1
-sudo dnf group upgrade multimedia --allowerasing --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin
+sudo dnf group upgrade -y multimedia --allowerasing --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin
 sudo dnf install -y intel-media-driver libva \
                libva-utils gstreamer1-vaapi \
                intel-gpu-tools mesa-dri-drivers
@@ -130,7 +130,7 @@ suboptimal performance on newer Intel laptops (Panther Lake / Core Ultra series)
 better performance on frameworks like the Framework Laptop 13 Pro:
 
 ```bash
-sudo dnf swap tuned-ppd power-profiles-daemon
+sudo dnf swap -y tuned-ppd power-profiles-daemon
 sudo systemctl enable --now power-profiles-daemon
 ```
 
@@ -232,7 +232,7 @@ flatpak install -y flathub com.discordapp.Discord \
                            io.github.realmazharhussain.GdmSettings \
                            org.signal.Signal \
                            com.gitbutler.gitbutler
-flatpak update
+flatpak update -y
 ```
 
 ### Install podman
@@ -366,7 +366,7 @@ gsettings set org.gnome.desktop.input-sources xkb-options "['caps:ctrl_modifier'
 Framework laptops deliver firmware updates (BIOS, retimer, and component controllers) via LVFS:
 
 ```bash
-fwupdmgr refresh && fwupdmgr update
+fwupdmgr refresh && fwupdmgr update -y
 ```
 
 ### Configure fingerprint reader
